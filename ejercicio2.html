@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 2 - Delimitación de Zonas de Riesgo</title>
+
+    <!-- CSS de Leaflet -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+        }
+        #estado {
+            padding: 10px 15px;
+            background: #f8f9fa;
+            border-left: 4px solid #dc3545;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+        #mapa {
+            height: 520px;
+            width: 100%;
+            border: 2px solid #ccc;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Ejercicio 2: Delimitación de Zonas de Riesgo - Huancayo</h2>
+    <div id="estado">Haz clic en el mapa para marcar los vértices (0/3).</div>
+    <div id="mapa"></div>
+
+    <!-- JS de Leaflet y script del ejercicio -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="ejercicio2.js"></script>
+</body>
+</html>

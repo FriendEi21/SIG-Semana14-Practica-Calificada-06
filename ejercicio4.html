@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 4 - Panel de Control de Capas</title>
+
+    <!-- CSS de Leaflet -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+        }
+        .contenedor {
+            display: flex;
+            gap: 20px;
+        }
+        #mapa {
+            height: 520px;
+            width: 75%;
+            border: 2px solid #ccc;
+            border-radius: 5px;
+        }
+        #panel-control {
+            width: 25%;
+            background: #f8f9fa;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .opcion-capa {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px;
+            margin-bottom: 10px;
+            background: #fff;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+        .punto-color {
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            border: 1px solid #000;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <h2>Ejercicio 4: Panel de Control de Capas - Huancayo</h2>
+
+    <div class="contenedor">
+        <!-- Visor Leaflet -->
+        <div id="mapa"></div>
+
+        <!-- REQUERIMIENTO 2: Panel HTML fuera del mapa con checkboxes marcados por defecto -->
+        <div id="panel-control">
+            <h3>Filtrar Incidencias</h3>
+            <p style="font-size: 13px; color: #555;">Marca o desmarca las categorías para mostrar u ocultar los reportes:</p>
+
+            <label class="opcion-capa">
+                <input type="checkbox" id="chkBaches" checked>
+                <span class="punto-color" style="background: red;"></span>
+                <strong>Baches</strong>
+            </label>
+
+            <label class="opcion-capa">
+                <input type="checkbox" id="chkFugas" checked>
+                <span class="punto-color" style="background: blue;"></span>
+                <strong>Fugas</strong>
+            </label>
+
+            <label class="opcion-capa">
+                <input type="checkbox" id="chkLuminarias" checked>
+                <span class="punto-color" style="background: orange;"></span>
+                <strong>Luminarias</strong>
+            </label>
+        </div>
+    </div>
+
+    <!-- JS de Leaflet y script del ejercicio -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="ejercicio4.js"></script>
+</body>
+</html>
